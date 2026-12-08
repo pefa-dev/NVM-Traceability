@@ -22,7 +22,7 @@ Body (JSON):
 
 ```json
 {
-  "userName": "pvw",
+  "userName": "<userName>",
   "password": "<password>"
 }
 ```
