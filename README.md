@@ -2,6 +2,7 @@
 
 - **Base URL:** https://nmv.pefa.com/
 - **Authentication:** Bearer token (JWT) obtained from the Token endpoint
+- **Traceability XML/XSD:** https://github.com/pefa-dev/fish-traceability
 
 ## Workflow
 
@@ -85,7 +86,7 @@ Authorization: `Bearer {{BearerToken}}`
         <ProducerName>Demo Kweker B.V.</ProducerName>
         <SpeciesFAO>MUS</SpeciesFAO>
         <SpeciesScientificName>Mytilus edulis</SpeciesScientificName>
-        <CatchProductionArea />
+        <CatchProductionArea>27.4</CatchProductionArea>
         <FishingGear />
         <DaysOfCatch>2026-05-13</DaysOfCatch>
         <Weight>10200</Weight>
@@ -107,4 +108,3 @@ Authorization: `Bearer {{BearerToken}}`
 ## Notes
 
 - Tokens expire after 4 hours. Call Token again to refresh `BearerToken`.
-
