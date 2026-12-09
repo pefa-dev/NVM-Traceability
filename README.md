@@ -82,7 +82,7 @@ Authorization: `Bearer {{BearerToken}}`
         <Vessel />
         <VesselName />
         <ProducerRegistration>NL12345678B09</ProducerRegistration>
-        <ProducerName>Van Damme Mosselkweek B.V.</ProducerName>
+        <ProducerName>Demo Kweker B.V.</ProducerName>
         <SpeciesFAO>MUS</SpeciesFAO>
         <SpeciesScientificName>Mytilus edulis</SpeciesScientificName>
         <CatchProductionArea />
